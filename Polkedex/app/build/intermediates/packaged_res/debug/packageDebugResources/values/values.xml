@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pokédex</string>
+    <style name="Theme.Polkedex" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FFF5F6FA</item>
+    </style>
+</resources>
